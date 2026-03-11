@@ -39,8 +39,23 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     'testapp',
-    'rest_framework'
+    'empapp',
+    'rest_framework',
+    'django_filters'
 ]
+
+
+
+
+
+REST_FRAMEWORK = {
+    
+
+    'DEFAULT_AUTHENTICATION_CLASSES':[
+        "rest_framework_simplejwt.authentication.JWTAuthentication"
+    ]
+
+}
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
